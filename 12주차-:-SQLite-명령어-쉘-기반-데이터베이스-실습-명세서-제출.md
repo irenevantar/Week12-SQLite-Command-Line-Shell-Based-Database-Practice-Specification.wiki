@@ -1,6 +1,9 @@
-![unnamed (1)](https://github.com/user-attachments/assets/e34b26d4-c190-470b-897d-ec992c093e59)
-![unnamed (2)](https://github.com/user-attachments/assets/8a9ef7ad-6922-44ec-96f4-bfad3c50030b)
-![unnamed (3)](https://github.com/user-attachments/assets/6e1b2022-58e2-4253-a470-25ef9dd72334)
+
+<img width="" height="" alt="스크린샷 2025-12-06 173711" src="https://github.com/user-attachments/assets/b0323d87-24b0-4061-8e8b-c1f0b90e5060" />
+<img width="" height="" alt="스크린샷 2025-12-06 173748" src="https://github.com/user-attachments/assets/d48f9695-cbfa-472a-bf0d-2b4459bf4aeb" />
+<img width="" height="" alt="스크린샷 2025-12-06 173841" src="https://github.com/user-attachments/assets/c3dc4540-4e97-4a24-80e9-3ba9801b21e1" />
+<img width="" height="" alt="스크린샷 2025-12-06 173913" src="https://github.com/user-attachments/assets/6c13fb13-3919-4791-8d14-1b39beff241c" />
+<img width="" height="" alt="스크린샷 2025-12-06 173955" src="https://github.com/user-attachments/assets/d8752642-35ac-498f-89cc-8306aab849bd" />
 
 # 실습 소감
 이번 SQLite 명령행 쉘 기반 데이터베이스 실습을 통해 데이터베이스의 기본적인 동작 원리를 직접 경험하고 이해할 수 있었습니다. 특히 초심자 입장에서 느낀 점은 다음과 같습니다.
